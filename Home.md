@@ -1,3 +1,64 @@
-Welcome to the NVidia_Surround_Assistant wiki!
+# NVidia Surround Assistant Wiki
 
+##Main Screen
+![NVSA_Main](Images/NVSA_MainScreen.png?raw=true "Nvidia Surround Assistant Main Screen")
 
+1. Add application to detetion list. Opens ![AddEditApplication](Images/AddEditApplication.png?raw=true "Add Edit Application")
+2. Toogle between default and surround profile. If the surround profile is active it will switch to the default profile. If the default profile is active it will switch to the surround profile.
+3. Open application settings.
+4. Toggle enable/disable the detection of said application. A green tick is enabled and a red cross is disabled.
+5. Exit application. This will also exit NVSA if the close to tray is enabled. 
+6. Launch application
+7. Edit application
+8. Remove application form database/detection list
+
+##Add/Edit Application
+![NVSA_AddEdit](Images/AddEditApplication.png?raw=true "Nvidia Surround Assistant Add Edit Application")
+
+1. Toggle enable/disable the detection of said application. A green tick is enabled and a red cross is disabled.
+2. At launch of application pause the it until the profile switch has finished and then un-pause
+3 Text that will be displayed on the main screen thumb
+4. Fullpath to the exe that is used for detection
+5. Display profile that will be switched to when the application is detected. This will default to the default surround profile
+6. How long to wait after application was detected to start checking for exit. Some applications start and exit multiple instantces before actually launching the application. (Max 600 sec = 10 min)
+7. How long to wait before switch back after the application exit's. (Max 120 sec = 2 min)
+8. List of found applications that match the search string.
+9. The name to search on IGDB for. Matches will be populated in 8.
+10. Start the search
+11. Allows the user to select a new cover image from the file sytem.
+12. Delete the current cover image
+13. Cover image to be dispalyed with the tumb on the main screen
+14. Open a file dialog to change the exe to be detected.
+15. Apply changes
+16. Cancel changes
+
+##Settings
+![NVSA_Settings](Images/Settings.png?raw=true "Nvidia Surround Assistant Settings")
+
+1. Enable to have NVSA start with windows. Disable to remove application form start
+2. Enable to have NVSA start minimized to the system tray. Disable to start NVSA maximized
+3. When the close button is clicked will minimize to tray and not exit application
+4. Click to open a context menu to select how to save the current disaply configuration. Can be saved as default, surround or custom profile
+5. Click to open a context menu with all available profiles. The profile can then be clicked and will then be applied.
+6. Launch the setup wizard.
+7. Default wait for start time used for new applications. 
+8. Default switchback time used for new applications. 
+9. Select what should happen when NVSA is closed and surround profile is active.
+  * Ask -> ask the user to select what to do.
+  * Always -> always switch back to default profile
+  * Never -> leave the current profile active and exit
+10. Select what should happen when an application in the detection list is closed and surround profile is active.
+  * Ask -> ask the user to select what to do.
+  * Always -> always switch back to default profile
+  * Never -> leave the current profile active
+11. Save the current window positions of open application, used to try and retsore the desktop, to the same setup as before the switch to surround, once the detected application exits.
+12. Show the log window at the bottom of the main window.
+13. Choose the log level. Each level disables the previous level. So if debug is selected all levels besides for trace are enabled.
+  * Trace -> all info of what is happening is saved
+  * Debug -> info required to debug the application
+  * Info -> main events 
+  * Warning -> waring and error
+  * Error -> only errors
+14. Apply settings
+15. Open about window
+16. Cancel settings
