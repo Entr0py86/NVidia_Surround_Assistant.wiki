@@ -1,6 +1,7 @@
-# NVidia Surround Assistant Wiki
+# NVidia Surround Assistant (NVSA) Wiki
 
-##Main Screen
+
+## Main Screen
 
 ![NVSA_Main](Images/NVSA_MainScreen.png?raw=true "Nvidia Surround Assistant Main Screen")
 
@@ -13,7 +14,7 @@
 7. Edit application
 8. Remove application form database/detection list
 
-##Add/Edit Application
+## Add/Edit Application
 
 ![NVSA_AddEdit](Images/AddEditApplication.png?raw=true "Nvidia Surround Assistant Add Edit Application")
 
@@ -34,7 +35,7 @@
 15. Apply changes
 16. Cancel changes
 
-##Settings
+## Settings
 
 ![NVSA_Settings](Images/Settings.png?raw=true "Nvidia Surround Assistant Settings")
 
