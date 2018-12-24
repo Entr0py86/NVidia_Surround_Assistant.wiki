@@ -1,5 +1,17 @@
 # NVidia Surround Assistant (NVSA) Wiki
 
+## How it works
+
+1. Add application into the detection list by clicking on the add button (main screen 1.)
+2. When any application in the detection list is launched, the configured application specific surround profile is loaded. If "Save window positions" is enabled the window positions are saved before the switch.
+3. NVSA will continue to monitor for the exit of the application. 
+4. Once the exit/close of the application is detected the default profile is loaded. If "Save window positions" is enabled the window positions that were saved before the switch are applied.
+
+### Notes
+* The user is also able to launch an application directly from NVSA. Some applications will work this way and others need to be launched via there respective launchers.
+* The "Save window positions" feature is a best effort feature and no gaurentee is given that this will work every time with every application.
+* The toggle between Surround and default profile will only switch between the Surround profile and the default profile but if a custom profile is active it will switch back to the default profile.
+* There is also a system tray icon that can be used via a right-click that has a menu with functions available. 
 
 ## Main Screen
 
